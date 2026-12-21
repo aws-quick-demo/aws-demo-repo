@@ -4,7 +4,7 @@ This is a sample Java / Maven / Spring Boot (version 1.5.6) application that can
 
 ## How to Run 
 
-This application is packaged as a war which has Tomcat 8 embedded. No Tomcat or JBoss installation is necessary. You run it using the ```java -jar``` command. '' edited by hari
+This application is packaged as a war which has Tomcat 8 embedded. No Tomcat or JBoss installation is necessary. You run it using the ```java -jar``` command. '' edited by hari agains
 
 * Clone this repository 
 * Make sure you are using JDK 1.8 and Maven 3.x
